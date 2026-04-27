@@ -1,0 +1,10 @@
+{
+  "name": "MM-HELIX",
+  "short_name": "MM-HELIX",
+  "description": "MachineMachine Arcade — drop the ball through the helix, dodge violet. Music by NoBanks.",
+  "start_url": "./index.html",
+  "display": "fullscreen",
+  "orientation": "portrait",
+  "background_color": "#000000",
+  "theme_color": "#000000"
+}
